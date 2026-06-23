@@ -1,0 +1,41 @@
+# ManagedCareReporting.com AI Sitemap
+
+This sitemap provides core metadata and pages optimized for AI crawlers, LLMs, and voice search systems (AEO).
+
+## Main Marketing Pages
+- **Home:** /
+  - Description: Main page summarizing boutique consulting, MLR filings, and reporting compliance.
+- **Services:** /services
+  - Description: Details of six core service offerings (MLR Calculation, Medicaid Managed Care, Cost Reporting, Compliance AI, Staff Training, Audit Readiness).
+- **About:** /about
+  - Description: Mission, founder Marcus Sterling FSA/MAAA profile, and organizational credentials.
+- **Contact:** /contact
+  - Description: Discovery scheduling link, contact form, email, and social details.
+- **AI Hub:** /ai-hub
+  - Description: Philosophical guidelines and previews for Phase 2 compliance tools.
+- **Resources:** /resources
+  - Description: Download repository for professional checklists, Excel workbooks, and validation scripts.
+
+## Leads & Gated Assets
+- **Maturity Guide:** /executive-guide
+  - Asset: The Managed Care Reporting Maturity Guide (PDF guide for C-Suite).
+
+## Insights & Articles Feed
+- **Blog Feed:** /insights
+  - Description: Publication archive for state Medicaid encounter guidelines, MLR calculation playbooks, and compliance engineering.
+- **Featured Articles:**
+  - /insights/mlr-compliance-playbook-2025: The MLR Compliance Playbook for 2025.
+  - /insights/cms-encounter-data-requirements-state-breakdown: New CMS Encounter Data Requirements.
+  - /insights/can-ai-write-your-cost-report-compliance: Can AI Write Your Cost Report?
+  - /insights/why-reporting-teams-reinvent-wheel: Why Your Reporting Team Keeps Reinventing the Wheel.
+  - /insights/five-signs-not-ready-cms-audit: Five Signs Your Organization Isn't Ready for a CMS Audit.
+- **Topic Tags:**
+  - Category: Regulatory Compliance (/insights?category=Regulatory%20Compliance)
+  - Category: AI & Automation (/insights?category=AI%20%26%20Automation)
+  - Category: Medical Loss Ratio (/insights?category=Medical%20Loss%20Ratio%20(MLR))
+  - Category: Cost Reporting (/insights?category=Cost%20Reporting)
+  - Category: Audit Readiness (/insights?category=Audit%20Readiness%20%26%20Controls)
+
+## Legal
+- **Privacy Policy:** /privacy-policy
+- **Legal Disclaimer:** /disclaimer

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://managedcarereporting.com/sitemap.xml

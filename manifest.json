@@ -1,0 +1,16 @@
+{
+  "name": "Managed Care Reporting",
+  "short_name": "MCR",
+  "description": "Expert consulting and AI-powered resources for Medicaid managed care reporting, MLR compliance, and cost reports.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0EA5A0",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
